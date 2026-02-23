@@ -1,0 +1,4 @@
+.vscode/
+build/
+thirdparty/mpp
+.clang-format
